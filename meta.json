@@ -1,0 +1,41 @@
+{
+ "markets": {
+  "CA": {
+   "asOf": "2026-12-31",
+   "generated": "2027-01-01T22:27:51+00:00",
+   "tickers": 1501,
+   "sessions": 760,
+   "source": "Yahoo Finance (yfinance) \u00b7 TMX directory, 2499 TSX symbols",
+   "warnings": [],
+   "mine": [
+    "AAPL"
+   ],
+   "notFound": []
+  },
+  "IN": {
+   "asOf": "2027-01-01",
+   "generated": "2027-01-01T15:08:38+00:00",
+   "tickers": 994,
+   "sessions": 760,
+   "source": "NSE bhavcopy (unadjusted for splits)",
+   "warnings": [],
+   "mine": [],
+   "notFound": []
+  },
+  "US": {
+   "asOf": "2026-12-31",
+   "generated": "2027-01-01T22:23:03+00:00",
+   "tickers": 1000,
+   "sessions": 760,
+   "source": "Yahoo Finance (yfinance) \u00b7 S&P 500/400/600, 1501 stocks",
+   "warnings": [
+    "No MASSIVE_API_KEY secret found, so US prices came from Yahoo Finance."
+   ],
+   "mine": [],
+   "notFound": []
+  }
+ },
+ "generated": "2027-01-01T22:28:03+00:00",
+ "v": 1,
+ "errors": {}
+}
